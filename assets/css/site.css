@@ -449,13 +449,13 @@ a.card { display: block; text-decoration: none; color: inherit; }
 .hero-txt { container-type: inline-size; }
 .hero h1 { font: 900 92px/0.98 var(--font); font-size: min(92px, 100cqi / 6.4); color: var(--white); letter-spacing: -1px; }
 .hero-sub { margin-top: 30px; font: 400 30px/1.4 var(--font); font-size: min(30px, 100cqi / 14.2); color: var(--white); }
-.hero-cta { margin-top: 36px; width: 320px; max-width: 100%; }
 /* Apple's badge is the one call to action outside the button system: official
    artwork, unaltered, at least 40px tall, with clear space around it. */
 .store-badge { display: inline-block; line-height: 0; }
 .store-badge img { display: block; width: auto; height: 54px; margin: 0; }
-.hero-badge { display: block; margin-top: 16px; width: 320px; max-width: 100%; text-align: center; }
-.hero-badge img { display: inline-block; }
+.hero-badge { display: block; width: fit-content; margin-top: 36px; }
+.hero-badge img { height: 60px; }
+.hero-more, .hero a.hero-more:hover { display: flex; width: fit-content; margin-top: 18px; color: var(--white); }
 .closing-badge { margin-top: 14px; }
 .join-badge { margin-top: 2px; }
 .hero-vis { min-width: 0; display: flex; justify-content: center; }
@@ -1058,9 +1058,10 @@ a, .cta, .faqd > summary, .toc a, .link-card, .logo-tile, .ct, .cta-arrow {
   .hero :focus-visible { outline-color: var(--white); }
   .hero h1 { font: 900 46px/1 var(--font); font-size: min(46px, 100cqi / 6.4); }
   .hero-sub { margin-top: 16px; font: 400 18px/1.4 var(--font); font-size: min(18px, 100cqi / 14.2); }
-  .hero-cta { display: flex; width: auto; margin: 22px 10px 0; }
-  .hero-badge { width: auto; margin-top: 12px; }
+  .hero-badge { margin-top: 22px; }
   .store-badge img { height: 48px; }
+  .hero-badge img { height: 54px; }
+  .hero-more, .hero a.hero-more:hover { margin-top: 14px; }
   .hero-vis { display: block; }
   .glimpse-wrap { width: auto; margin: 24px 0 34px; }
   .glimpse { height: 340px; padding: 14px 12px 0; border-radius: 26px; }
