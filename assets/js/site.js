@@ -246,7 +246,7 @@
       [".know", "", 0, 0],
       [".know .faqd", "", 70, 120],
       [".closing", "", 0, 0],
-      [".closing-in img", "pop", 0, 200]
+      [".closing-in > img", "pop", 0, 200]
     ];
     var targets = [];
     groups.forEach(function (g) {
