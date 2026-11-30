@@ -64,11 +64,12 @@
   }
 
   /* No orphans ------------------------------------------------------------
-     Ties the last two words of every heading, paragraph and list item with a
-     no-break space, so a block's final word never sits alone on a line. Done
-     here rather than by hand in the HTML, so new copy is covered too. Skips
-     anything already tied and anything inside a script-built bar. ------- */
-  Array.prototype.forEach.call(document.querySelectorAll("h1, h2, h3, p, li, summary"), function (el) {
+     Ties the last two words of every heading, paragraph, list item and legal
+     contents link with a no-break space, so a block's final word never sits
+     alone on a line. Done here rather than by hand in the HTML, so new copy is
+     covered too. Skips anything already tied and anything inside a
+     script-built bar. --------------------------------------------------- */
+  Array.prototype.forEach.call(document.querySelectorAll("h1, h2, h3, p, li, summary, .toc a"), function (el) {
     var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
     var last = null, node;
     while ((node = walker.nextNode())) { if (/\S/.test(node.data)) last = node; }
