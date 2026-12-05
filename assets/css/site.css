@@ -667,6 +667,24 @@ a.card { display: block; text-decoration: none; color: inherit; }
 .in-line { font: 600 14px/1.45 var(--font); color: var(--ink); }
 .cap { margin: 14px 0; text-align: center; font: 400 14px/1.4 var(--font); color: var(--caption); }
 .vis-share { padding: 20px 40px 10px 60px; }
+/* Places: the app's map card and ranked list (Blok screen › Places). The map is
+   drawn for the site; the markers are the app's own: a 16pt red diamond, a
+   30pt numbered one for a cluster, two near entries as two diamonds. */
+.vis-places { padding: 20px 40px 10px 60px; }
+.pl-stack { display: grid; gap: 12px; max-width: 440px; }
+.pl-map { position: relative; overflow: hidden; border-radius: 20px; background: var(--white); border: 1px solid var(--hair); border-bottom: 3px solid var(--lip); }
+.pl-map svg { display: block; width: 100%; height: auto; }
+.pl-list { padding: 4px 16px; border-radius: 20px; background: var(--white); border: 1px solid var(--hair); border-bottom: 3px solid var(--lip); }
+.pl-row { display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; }
+.pl-row + .pl-row { border-top: 1px solid var(--hair); }
+.pl-rank { width: 14px; padding-top: 1px; font: 800 15px/1.2 var(--font); color: var(--ink-soft); text-align: center; }
+.pl-main { flex: 1; min-width: 0; }
+.pl-top { display: flex; justify-content: space-between; font: 800 16px/1.2 var(--font); color: var(--ink); }
+.pl-bar { display: block; height: 6px; margin: 7px 0 5px; border-radius: 3px; background: #ECE8F8; overflow: hidden; }
+.pl-bar i { display: block; height: 100%; border-radius: 3px; background: #7C3AED; }
+.pl-sub { font: 600 12px/1 var(--font); color: var(--ink-soft); }
+@media (max-width: 768px) { .vis-places { padding: 22px 0 0; } }
+
 .shared {
   display: flex; align-items: center; gap: 14px; width: fit-content; margin: 14px 0 0 24px;
   padding: 8px 18px 8px 8px; border-radius: 999px; background: var(--white);
