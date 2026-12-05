@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.memoblok.app",
+      "sha256_cert_fingerprints": [
+        "77:C7:90:E8:4A:E2:FE:26:8B:12:BA:C6:99:B9:88:F9:13:22:50:2D:BA:F3:03:B8:1D:C7:7F:A1:87:C8:AF:E4",
+        "86:29:B1:2D:3F:CA:2C:BD:48:AB:FC:41:8C:A8:BC:80:5A:15:96:79:0E:97:9F:DF:3A:29:B7:19:39:69:06:CC",
+        "E0:9B:E7:91:79:7F:C1:0F:6A:90:D3:90:8F:B6:CD:15:33:A0:18:34:2B:0E:27:ED:95:1C:B7:A0:04:C4:E9:1F"
+      ]
+    }
+  }
+]
