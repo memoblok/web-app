@@ -592,6 +592,33 @@ a.card { display: block; text-decoration: none; color: inherit; }
 .vis-last { padding: 80px 40px 10px 60px; }
 .vis-last > svg, .vis-last > .hand { z-index: 2; }
 .last-stack { display: flex; flex-direction: column; gap: 10px; }
+/* The widget band (1.0.8): two small widgets drawn from the real faces
+   (widgets/BlokWidget.tsx in the app), in SF Rounded where the system has it. */
+.vis-widget { padding: 64px 40px 10px 60px; }
+.vis-widget > svg, .vis-widget > .hand { z-index: 2; }
+.wg-row { display: flex; gap: 22px; }
+.wg {
+  position: relative; flex: none; width: 170px; height: 170px; box-sizing: border-box;
+  display: flex; flex-direction: column; padding: 16px; border-radius: 26px; background: #fff;
+  border: 1px solid var(--hair); box-shadow: 0 8px 22px rgba(30, 27, 46, 0.10);
+  font-family: ui-rounded, "SF Pro Rounded", "Nunito Sans", sans-serif;
+}
+.wg-tile { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+.wg-tile img { width: 34px; height: 34px; object-fit: contain; }
+.wg-ring { position: absolute; top: 16px; right: 14px; width: 48px; height: 44px; }
+.wg-ring img { position: absolute; left: 2px; top: -4px; width: 48px; height: 52px; }
+.wg-sp { flex: 1; }
+.wg-name { font: 600 15px/19px ui-rounded, "SF Pro Rounded", "Nunito Sans", sans-serif; color: #7a7a7f; }
+.wg-fig { display: flex; align-items: baseline; gap: 5px; height: 36px; }
+.wg-fig b { font: 700 30px/36px ui-rounded, "SF Pro Rounded", "Nunito Sans", sans-serif; color: #3a3a3a; }
+.wg-fig span { font: 600 17px ui-rounded, "SF Pro Rounded", "Nunito Sans", sans-serif; color: #7a7a7f; }
+.wg-bar { height: 4px; margin: 1px 0 4px; border-radius: 2px; background: #e9e9ec; }
+.wg-bar i { display: block; height: 100%; border-radius: 2px; background: #3a3a3a; }
+.wg-line { font: 500 13px/17px ui-rounded, "SF Pro Rounded", "Nunito Sans", sans-serif; color: #7a7a7f; }
+@media (max-width: 768px) {
+  .vis-widget { padding: 70px 0 0; }
+  .wg-row { gap: 12px; zoom: 0.9; }
+}
 .vis-goals { padding: 10px 40px 10px 60px; }
 .goal-list { display: flex; flex-direction: column; gap: 16px; }
 /* Chips sitting on a tinted card or band: white, with the card edge and lip,
